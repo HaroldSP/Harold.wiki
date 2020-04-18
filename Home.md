@@ -1,3 +1,4 @@
 Welcome to the Harold wiki!
 
-1. https://github.com/HaroldSP/Harold.wiki.git
+1. Useful links
+2. Comments on starred repos
