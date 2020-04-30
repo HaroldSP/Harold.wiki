@@ -2,3 +2,4 @@ Welcome to the Harold wiki!
 
 1. [Useful links](https://github.com/HaroldSP/Harold/wiki/1.-Useful-links)
 2. [Comments on starred repos](https://github.com/HaroldSP/Harold/wiki/2.-Comments-on-starred-repos)
+3. [Installing OpenCV on Raspberry pi4](https://github.com/HaroldSP/Harold/wiki/3.-Installing-OpenCV-on-Raspberry-pi-4)
