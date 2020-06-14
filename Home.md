@@ -6,4 +6,4 @@ Welcome to the Harold wiki!
 4. [Installing darknet nnpack to run YOLOv3 on Raspberry pi 4](https://github.com/HaroldSP/Harold/wiki/4.-Installing-darknet-nnpack-to-run-YOLOv3-on-Raspberry-pi-4)
 5. [Ok, ROS! (on Raspberry Pi 4)](https://github.com/HaroldSP/Harold/wiki/5.-Ok,-ROS!-(on-Raspberry-Pi-4))
 6.
-7. [7. Seriously, why not Ubuntu Focal on Raspberry Pi 4 ?]
+7. [Seriously, why not Ubuntu Focal on Raspberry Pi 4 ?](https://github.com/HaroldSP/Harold/wiki/7.-Seriously,-why-not-Ubuntu-Focal-on-Raspberry-Pi-4-%3F)
