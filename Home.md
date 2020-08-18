@@ -7,3 +7,4 @@ Welcome to the Harold wiki!
 5. [Ok, ROS! (on Raspberry Pi 4)](https://github.com/HaroldSP/Harold/wiki/5.-Ok,-ROS!-(on-Raspberry-Pi-4))
 6.
 7. [Seriously, why not Ubuntu Focal on Raspberry Pi 4 ?](https://github.com/HaroldSP/Harold/wiki/7.-Seriously,-why-not-Ubuntu-Focal-on-Raspberry-Pi-4-%3F)
+8. [Easy how-to guide to the Idena](https://github.com/HaroldSP/Harold/wiki/8.-Easy-how-to-guide-to-the-Idena)
