@@ -7,4 +7,4 @@
 5. [Ok, ROS! (on Raspberry Pi 4)](https://github.com/HaroldSP/Harold/wiki/5.-Ok,-ROS!-(on-Raspberry-Pi-4).-Melodic-&-Noetic)
 6. [Seriously, why not Ubuntu Focal on Raspberry Pi 4 ?](https://github.com/HaroldSP/Harold/wiki/6.-Seriously,-why-not-Ubuntu-Focal-on-Raspberry-Pi-4-%3F)
 7. [Easy how-to guide to the Idena](https://github.com/HaroldSP/Harold/wiki/7.-Easy-how-to-guide-to-the-Idena-(30.11.2020-UPDATE))
-8. [LAN shared node on RPi 4](link)
+8. [LAN shared node on RPi 4](https://github.com/HaroldSP/Harold/wiki/8.-LAN-shared-node-on-RPi-4)
